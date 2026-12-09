@@ -147,6 +147,13 @@ The preferred way to set them is via ``TEXT_EDITOR_SETTINGS``, which mirrors
 ``djangocms-text-ckeditor``, ``CKEDITOR_SETTINGS`` is also forwarded to the
 frontend (even when the frontend is not CKEditor 4).
 
+For CKEditor 4, ``removePlugins``, ``disallowedContent``, and
+``extraAllowedContent`` extend the built-in settings. Content rules accept
+both CKEditor string and object formats. The built-in plugin exclusions and
+disallowed content remain enforced, and ``allowedContent`` stays ``False``
+to keep automatic content filtering enabled. Additional allowed content is
+still subject to disallowed rules and server-side HTML sanitization.
+
 Example TipTap configuration (matches the defaults):
 
 .. code-block:: python

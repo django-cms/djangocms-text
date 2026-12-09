@@ -2,6 +2,14 @@
 Changelog
 =========
 
+Unreleased
+==========
+
+* fix: Honor CKEditor 4 ``removePlugins``, ``disallowedContent``, and
+  ``extraAllowedContent`` in ``TEXT_EDITOR_SETTINGS`` by extending the built-in
+  settings while preserving their restrictions. Support string and object
+  content rules. See https://github.com/django-cms/djangocms-text/issues/230.
+
 1.0.2 (2026-10-15)
 ==================
 

@@ -12,6 +12,36 @@ import './ckeditor4_plugins/cmsplugins/plugin';
 import './ckeditor4_plugins/cmsresize/plugin';
 import './ckeditor4_plugins/cmswidget/plugin';
 
+// Disallowed rules accept strings or objects, but unlike allowed rules they
+// cannot be combined in an array. Normalize object rules through CKEditor so
+// overlapping element names and named rules cannot overwrite the defaults.
+function mergeDisallowedContent(defaultRules, siteRules, requiredContent) {
+    if (!siteRules) {
+        return defaultRules;
+    }
+    const filter = new CKEDITOR.filter(requiredContent);
+    try {
+        filter.disallow(defaultRules);
+        filter.disallow(siteRules);
+        // Missing CMS markers or attributes can make clean_plugins() delete
+        // child plugins on save. Reject these settings before editing begins.
+        if (!filter.check(requiredContent)) {
+            throw new Error('CKEditor 4 disallowedContent must preserve the cms-plugin element ' +
+                'and its built-in attributes (id, title, name, alt, render-plugin, type).');
+        }
+        if (typeof siteRules === 'string') {
+            return defaultRules + ';' + siteRules;
+        }
+        const rules = {};
+        filter.disallowedContent.forEach((rule, index) => {
+            rules['$cms' + index] = rule;
+        });
+        return rules;
+    } finally {
+        filter.destroy();
+    }
+}
+
 // Configure cmsplugin
 
 
@@ -65,13 +95,20 @@ window.cms_editor_plugin = {
     create: function(el, inModal, content, settings, save_callback) {
         const all_options = Object.assign({}, this.options, settings.options);
 
-        // These restrictions are security invariants, not site-customizable
-        // presentation options. Server-side sanitization happens only after
-        // submit and cannot protect the administrator while CKEditor parses.
+        // Keep the built-in restrictions while allowing sites to add rules.
+        // Server-side sanitization happens only after submit and cannot protect
+        // the administrator while CKEditor parses.
         all_options.allowedContent = false;
-        all_options.extraAllowedContent = this.options.extraAllowedContent;
-        all_options.disallowedContent = this.options.disallowedContent;
-        all_options.removePlugins = this.options.removePlugins;
+        all_options.extraAllowedContent = [
+            this.options.extraAllowedContent, settings.options.extraAllowedContent
+        ].filter(Boolean);
+        all_options.disallowedContent = mergeDisallowedContent(
+            this.options.disallowedContent, settings.options.disallowedContent, this.options.extraAllowedContent
+        );
+        all_options.removePlugins = Array.from(new Set(
+            [this.options.removePlugins, settings.options.removePlugins]
+                .filter(Boolean).join(',').split(',').map((name) => name.trim()).filter(Boolean)
+        )).join(',');
         if (CKEDITOR.dtd.$cdata) {
             delete CKEDITOR.dtd.$cdata.script;
             delete CKEDITOR.dtd.$cdata.style;

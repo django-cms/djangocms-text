@@ -133,4 +133,40 @@ describe('CKEditor 4 site settings', () => {
             filter.destroy();
         }
     });
+
+    const invalidRules = [
+        'cms-plugin',
+        'p;cms-plugin',
+        '*[id]',
+        '*[i*]',
+        'cms-plugin[*]',
+        {'cms-plugin': true},
+        {'*': {attributes: 'id'}},
+        {$cms0: {elements: 'cms-plugin'}},
+        {$marker: {elements: {'cms-plugin': true}, attributes: 'id'}},
+        ...['id', 'title', 'name', 'alt', 'render-plugin', 'type'].map((attribute) =>
+            'cms-plugin[' + attribute + ']'
+        )
+    ];
+
+    it.each(invalidRules.flatMap((rules) => [[rules, false], [rules, true]]))(
+        'rejects rules that strip CMS markers: %p (inline=%s)', (rules, inline) => {
+            const settings = {disallowedContent: rules};
+            const original = JSON.stringify(settings);
+            const existingFilters = Object.keys(CKEDITOR.filter.instances);
+
+            expect(() => create(settings, inline)).toThrow(/disallowedContent.*cms-plugin/);
+            expect(CKEDITOR.replace).not.toHaveBeenCalled();
+            expect(CKEDITOR.inline).not.toHaveBeenCalled();
+            expect(plugin._editors).toEqual({});
+            expect(Object.keys(CKEDITOR.filter.instances)).toEqual(existingFilters);
+            expect(JSON.stringify(settings)).toBe(original);
+        }
+    );
+
+    it.each(['cms-plugin{float}', 'cms-plugin(blocked)', '*[data-custom]'])(
+        'allows restrictions that preserve built-in CMS markup: %s', (rules) => {
+            withFilter(create({disallowedContent: rules}), expectBuiltInRules);
+        }
+    );
 });

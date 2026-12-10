@@ -153,6 +153,11 @@ both CKEditor string and object formats. The built-in plugin exclusions and
 disallowed content remain enforced, and ``allowedContent`` stays ``False``
 to keep automatic content filtering enabled. Additional allowed content is
 still subject to disallowed rules and server-side HTML sanitization.
+Configurations that disallow the internal ``cms-plugin`` element or any of
+its built-in attributes (``id``, ``title``, ``name``, ``alt``, ``render-plugin``,
+and ``type``) raise an error before the editor opens, to prevent embedded
+plugins from being removed on save. This also applies to wildcard rules
+such as ``*[id]``.
 
 Example TipTap configuration (matches the defaults):
 

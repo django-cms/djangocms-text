@@ -15,22 +15,31 @@ import './ckeditor4_plugins/cmswidget/plugin';
 // Disallowed rules accept strings or objects, but unlike allowed rules they
 // cannot be combined in an array. Normalize object rules through CKEditor so
 // overlapping element names and named rules cannot overwrite the defaults.
-function mergeDisallowedContent(defaultRules, siteRules) {
+function mergeDisallowedContent(defaultRules, siteRules, requiredContent) {
     if (!siteRules) {
         return defaultRules;
     }
-    if (typeof siteRules === 'string') {
-        return defaultRules + ';' + siteRules;
+    const filter = new CKEDITOR.filter(requiredContent);
+    try {
+        filter.disallow(defaultRules);
+        filter.disallow(siteRules);
+        // Missing CMS markers or attributes can make clean_plugins() delete
+        // child plugins on save. Reject these settings before editing begins.
+        if (!filter.check(requiredContent)) {
+            throw new Error('CKEditor 4 disallowedContent must preserve the cms-plugin element ' +
+                'and its built-in attributes (id, title, name, alt, render-plugin, type).');
+        }
+        if (typeof siteRules === 'string') {
+            return defaultRules + ';' + siteRules;
+        }
+        const rules = {};
+        filter.disallowedContent.forEach((rule, index) => {
+            rules['$cms' + index] = rule;
+        });
+        return rules;
+    } finally {
+        filter.destroy();
     }
-    const filter = new CKEDITOR.filter();
-    filter.disallow(defaultRules);
-    filter.disallow(siteRules);
-    const rules = {};
-    filter.disallowedContent.forEach((rule, index) => {
-        rules['$cms' + index] = rule;
-    });
-    filter.destroy();
-    return rules;
 }
 
 // Configure cmsplugin
@@ -94,7 +103,7 @@ window.cms_editor_plugin = {
             this.options.extraAllowedContent, settings.options.extraAllowedContent
         ].filter(Boolean);
         all_options.disallowedContent = mergeDisallowedContent(
-            this.options.disallowedContent, settings.options.disallowedContent
+            this.options.disallowedContent, settings.options.disallowedContent, this.options.extraAllowedContent
         );
         all_options.removePlugins = Array.from(new Set(
             [this.options.removePlugins, settings.options.removePlugins]

@@ -31,56 +31,56 @@ msgstr "Lülita tekstipluginite reasisene muutmisrežiim"
 
 #: contrib/filer_image/__init__.py:87
 msgid "Filer image"
-msgstr ""
+msgstr "Fileri pilt"
 
 #: contrib/filer_image/__init__.py:102
 msgid "Image class"
-msgstr ""
+msgstr "Pildi klass"
 
 #: editors.py:33
 msgid "Text editor"
-msgstr ""
+msgstr "Tekstiredaktor"
 
 #: editors.py:34
 msgid "Formatting"
-msgstr ""
+msgstr "Vormindamine"
 
 #: editors.py:35
 msgid "Block formatting"
-msgstr ""
+msgstr "Ploki vormindamine"
 
 #: editors.py:36
 msgid "Block actions"
-msgstr ""
+msgstr "Ploki toimingud"
 
 #: editors.py:37
 msgid "Editor options"
-msgstr ""
+msgstr "Redaktori valikud"
 
 #: editors.py:38
 msgid "Save"
-msgstr ""
+msgstr "Salvesta"
 
 #: editors.py:39
 msgid "Cancel"
-msgstr ""
+msgstr "Loobu"
 
 #: editors.py:40
 msgid "Close"
-msgstr ""
+msgstr "Sulge"
 
 #: editors.py:41
 msgid "Link suggestions"
-msgstr ""
+msgstr "Lingisoovitused"
 
 #: editors.py:42
 msgid "More results"
-msgstr ""
+msgstr "Rohkem tulemusi"
 
 #: editors.py:43
 #, python-brace-format
 msgid "Suggestions: {count}"
-msgstr ""
+msgstr "Soovitusi: {count}"
 
 #: editors.py:46
 msgid "Undo"

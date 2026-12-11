@@ -31,56 +31,56 @@ msgstr "Perjungti eilutinio redagavimo režimą teksto įskiepiams"
 
 #: contrib/filer_image/__init__.py:87
 msgid "Filer image"
-msgstr ""
+msgstr "Filer paveikslėlis"
 
 #: contrib/filer_image/__init__.py:102
 msgid "Image class"
-msgstr ""
+msgstr "Paveikslėlio klasė"
 
 #: editors.py:33
 msgid "Text editor"
-msgstr ""
+msgstr "Teksto rengyklė"
 
 #: editors.py:34
 msgid "Formatting"
-msgstr ""
+msgstr "Formatavimas"
 
 #: editors.py:35
 msgid "Block formatting"
-msgstr ""
+msgstr "Bloko formatavimas"
 
 #: editors.py:36
 msgid "Block actions"
-msgstr ""
+msgstr "Bloko veiksmai"
 
 #: editors.py:37
 msgid "Editor options"
-msgstr ""
+msgstr "Rengyklės parinktys"
 
 #: editors.py:38
 msgid "Save"
-msgstr ""
+msgstr "Įrašyti"
 
 #: editors.py:39
 msgid "Cancel"
-msgstr ""
+msgstr "Atsisakyti"
 
 #: editors.py:40
 msgid "Close"
-msgstr ""
+msgstr "Užverti"
 
 #: editors.py:41
 msgid "Link suggestions"
-msgstr ""
+msgstr "Nuorodų pasiūlymai"
 
 #: editors.py:42
 msgid "More results"
-msgstr ""
+msgstr "Daugiau rezultatų"
 
 #: editors.py:43
 #, python-brace-format
 msgid "Suggestions: {count}"
-msgstr ""
+msgstr "Pasiūlymai: {count}"
 
 #: editors.py:46
 msgid "Undo"

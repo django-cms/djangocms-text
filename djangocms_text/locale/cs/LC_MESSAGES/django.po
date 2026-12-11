@@ -31,56 +31,56 @@ msgstr "Přepnout režim inline úprav pro textové pluginy"
 
 #: contrib/filer_image/__init__.py:87
 msgid "Filer image"
-msgstr ""
+msgstr "Obrázek Filer"
 
 #: contrib/filer_image/__init__.py:102
 msgid "Image class"
-msgstr ""
+msgstr "Třída obrázku"
 
 #: editors.py:33
 msgid "Text editor"
-msgstr ""
+msgstr "Textový editor"
 
 #: editors.py:34
 msgid "Formatting"
-msgstr ""
+msgstr "Formátování"
 
 #: editors.py:35
 msgid "Block formatting"
-msgstr ""
+msgstr "Formátování bloku"
 
 #: editors.py:36
 msgid "Block actions"
-msgstr ""
+msgstr "Akce bloku"
 
 #: editors.py:37
 msgid "Editor options"
-msgstr ""
+msgstr "Možnosti editoru"
 
 #: editors.py:38
 msgid "Save"
-msgstr ""
+msgstr "Uložit"
 
 #: editors.py:39
 msgid "Cancel"
-msgstr ""
+msgstr "Zrušit"
 
 #: editors.py:40
 msgid "Close"
-msgstr ""
+msgstr "Zavřít"
 
 #: editors.py:41
 msgid "Link suggestions"
-msgstr ""
+msgstr "Návrhy odkazů"
 
 #: editors.py:42
 msgid "More results"
-msgstr ""
+msgstr "Další výsledky"
 
 #: editors.py:43
 #, python-brace-format
 msgid "Suggestions: {count}"
-msgstr ""
+msgstr "Návrhy: {count}"
 
 #: editors.py:46
 msgid "Undo"

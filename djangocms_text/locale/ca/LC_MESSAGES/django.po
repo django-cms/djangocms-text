@@ -31,56 +31,56 @@ msgstr "Commuta el mode d'edició en línia per als connectors de text"
 
 #: contrib/filer_image/__init__.py:87
 msgid "Filer image"
-msgstr ""
+msgstr "Imatge Filer"
 
 #: contrib/filer_image/__init__.py:102
 msgid "Image class"
-msgstr ""
+msgstr "Classe de la imatge"
 
 #: editors.py:33
 msgid "Text editor"
-msgstr ""
+msgstr "Editor de text"
 
 #: editors.py:34
 msgid "Formatting"
-msgstr ""
+msgstr "Formatació"
 
 #: editors.py:35
 msgid "Block formatting"
-msgstr ""
+msgstr "Formatació del bloc"
 
 #: editors.py:36
 msgid "Block actions"
-msgstr ""
+msgstr "Accions del bloc"
 
 #: editors.py:37
 msgid "Editor options"
-msgstr ""
+msgstr "Opcions de l’editor"
 
 #: editors.py:38
 msgid "Save"
-msgstr ""
+msgstr "Desa"
 
 #: editors.py:39
 msgid "Cancel"
-msgstr ""
+msgstr "Cancel·la"
 
 #: editors.py:40
 msgid "Close"
-msgstr ""
+msgstr "Tanca"
 
 #: editors.py:41
 msgid "Link suggestions"
-msgstr ""
+msgstr "Suggeriments d’enllaços"
 
 #: editors.py:42
 msgid "More results"
-msgstr ""
+msgstr "Més resultats"
 
 #: editors.py:43
 #, python-brace-format
 msgid "Suggestions: {count}"
-msgstr ""
+msgstr "Suggeriments: {count}"
 
 #: editors.py:46
 msgid "Undo"

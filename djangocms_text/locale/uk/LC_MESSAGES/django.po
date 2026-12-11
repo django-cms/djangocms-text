@@ -31,56 +31,56 @@ msgstr "Перемкнути режим вбудованого редагува�
 
 #: contrib/filer_image/__init__.py:87
 msgid "Filer image"
-msgstr ""
+msgstr "Зображення Filer"
 
 #: contrib/filer_image/__init__.py:102
 msgid "Image class"
-msgstr ""
+msgstr "Клас зображення"
 
 #: editors.py:33
 msgid "Text editor"
-msgstr ""
+msgstr "Текстовий редактор"
 
 #: editors.py:34
 msgid "Formatting"
-msgstr ""
+msgstr "Форматування"
 
 #: editors.py:35
 msgid "Block formatting"
-msgstr ""
+msgstr "Форматування блоку"
 
 #: editors.py:36
 msgid "Block actions"
-msgstr ""
+msgstr "Дії з блоком"
 
 #: editors.py:37
 msgid "Editor options"
-msgstr ""
+msgstr "Параметри редактора"
 
 #: editors.py:38
 msgid "Save"
-msgstr ""
+msgstr "Зберегти"
 
 #: editors.py:39
 msgid "Cancel"
-msgstr ""
+msgstr "Скасувати"
 
 #: editors.py:40
 msgid "Close"
-msgstr ""
+msgstr "Закрити"
 
 #: editors.py:41
 msgid "Link suggestions"
-msgstr ""
+msgstr "Пропозиції посилань"
 
 #: editors.py:42
 msgid "More results"
-msgstr ""
+msgstr "Більше результатів"
 
 #: editors.py:43
 #, python-brace-format
 msgid "Suggestions: {count}"
-msgstr ""
+msgstr "Пропозиції: {count}"
 
 #: editors.py:46
 msgid "Undo"

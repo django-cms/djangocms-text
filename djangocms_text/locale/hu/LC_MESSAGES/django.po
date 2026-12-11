@@ -31,56 +31,56 @@ msgstr "Szövegbővítmények soron belüli szerkesztési módjának váltása"
 
 #: contrib/filer_image/__init__.py:87
 msgid "Filer image"
-msgstr ""
+msgstr "Filer-kép"
 
 #: contrib/filer_image/__init__.py:102
 msgid "Image class"
-msgstr ""
+msgstr "Kép osztálya"
 
 #: editors.py:33
 msgid "Text editor"
-msgstr ""
+msgstr "Szövegszerkesztő"
 
 #: editors.py:34
 msgid "Formatting"
-msgstr ""
+msgstr "Formázás"
 
 #: editors.py:35
 msgid "Block formatting"
-msgstr ""
+msgstr "Blokk formázása"
 
 #: editors.py:36
 msgid "Block actions"
-msgstr ""
+msgstr "Blokkműveletek"
 
 #: editors.py:37
 msgid "Editor options"
-msgstr ""
+msgstr "Szerkesztő beállításai"
 
 #: editors.py:38
 msgid "Save"
-msgstr ""
+msgstr "Mentés"
 
 #: editors.py:39
 msgid "Cancel"
-msgstr ""
+msgstr "Mégse"
 
 #: editors.py:40
 msgid "Close"
-msgstr ""
+msgstr "Bezárás"
 
 #: editors.py:41
 msgid "Link suggestions"
-msgstr ""
+msgstr "Hivatkozásjavaslatok"
 
 #: editors.py:42
 msgid "More results"
-msgstr ""
+msgstr "További találatok"
 
 #: editors.py:43
 #, python-brace-format
 msgid "Suggestions: {count}"
-msgstr ""
+msgstr "Javaslatok: {count}"
 
 #: editors.py:46
 msgid "Undo"

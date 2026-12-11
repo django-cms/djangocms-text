@@ -31,56 +31,56 @@ msgstr "تبديل وضع التحرير المضمّن لإضافات النص"
 
 #: contrib/filer_image/__init__.py:87
 msgid "Filer image"
-msgstr ""
+msgstr "صورة Filer"
 
 #: contrib/filer_image/__init__.py:102
 msgid "Image class"
-msgstr ""
+msgstr "فئة الصورة"
 
 #: editors.py:33
 msgid "Text editor"
-msgstr ""
+msgstr "محرر النصوص"
 
 #: editors.py:34
 msgid "Formatting"
-msgstr ""
+msgstr "التنسيق"
 
 #: editors.py:35
 msgid "Block formatting"
-msgstr ""
+msgstr "تنسيق الكتل"
 
 #: editors.py:36
 msgid "Block actions"
-msgstr ""
+msgstr "إجراءات الكتل"
 
 #: editors.py:37
 msgid "Editor options"
-msgstr ""
+msgstr "خيارات المحرر"
 
 #: editors.py:38
 msgid "Save"
-msgstr ""
+msgstr "حفظ"
 
 #: editors.py:39
 msgid "Cancel"
-msgstr ""
+msgstr "إلغاء"
 
 #: editors.py:40
 msgid "Close"
-msgstr ""
+msgstr "إغلاق"
 
 #: editors.py:41
 msgid "Link suggestions"
-msgstr ""
+msgstr "اقتراحات الروابط"
 
 #: editors.py:42
 msgid "More results"
-msgstr ""
+msgstr "المزيد من النتائج"
 
 #: editors.py:43
 #, python-brace-format
 msgid "Suggestions: {count}"
-msgstr ""
+msgstr "الاقتراحات: {count}"
 
 #: editors.py:46
 msgid "Undo"

@@ -31,56 +31,56 @@ msgstr "Alternar o modo de edición en liña para plugins de texto"
 
 #: contrib/filer_image/__init__.py:87
 msgid "Filer image"
-msgstr ""
+msgstr "Imaxe de Filer"
 
 #: contrib/filer_image/__init__.py:102
 msgid "Image class"
-msgstr ""
+msgstr "Clase da imaxe"
 
 #: editors.py:33
 msgid "Text editor"
-msgstr ""
+msgstr "Editor de texto"
 
 #: editors.py:34
 msgid "Formatting"
-msgstr ""
+msgstr "Formato"
 
 #: editors.py:35
 msgid "Block formatting"
-msgstr ""
+msgstr "Formato do bloque"
 
 #: editors.py:36
 msgid "Block actions"
-msgstr ""
+msgstr "Accións do bloque"
 
 #: editors.py:37
 msgid "Editor options"
-msgstr ""
+msgstr "Opcións do editor"
 
 #: editors.py:38
 msgid "Save"
-msgstr ""
+msgstr "Gardar"
 
 #: editors.py:39
 msgid "Cancel"
-msgstr ""
+msgstr "Cancelar"
 
 #: editors.py:40
 msgid "Close"
-msgstr ""
+msgstr "Pechar"
 
 #: editors.py:41
 msgid "Link suggestions"
-msgstr ""
+msgstr "Suxestións de ligazóns"
 
 #: editors.py:42
 msgid "More results"
-msgstr ""
+msgstr "Máis resultados"
 
 #: editors.py:43
 #, python-brace-format
 msgid "Suggestions: {count}"
-msgstr ""
+msgstr "Suxestións: {count}"
 
 #: editors.py:46
 msgid "Undo"

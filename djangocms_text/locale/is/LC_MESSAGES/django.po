@@ -31,56 +31,56 @@ msgstr "Skipta um innlínu breytingaham fyrir textaviðbætur"
 
 #: contrib/filer_image/__init__.py:87
 msgid "Filer image"
-msgstr ""
+msgstr "Filer-mynd"
 
 #: contrib/filer_image/__init__.py:102
 msgid "Image class"
-msgstr ""
+msgstr "Klasi myndar"
 
 #: editors.py:33
 msgid "Text editor"
-msgstr ""
+msgstr "Textaritill"
 
 #: editors.py:34
 msgid "Formatting"
-msgstr ""
+msgstr "Snið"
 
 #: editors.py:35
 msgid "Block formatting"
-msgstr ""
+msgstr "Snið blokkar"
 
 #: editors.py:36
 msgid "Block actions"
-msgstr ""
+msgstr "Aðgerðir blokkar"
 
 #: editors.py:37
 msgid "Editor options"
-msgstr ""
+msgstr "Valkostir ritils"
 
 #: editors.py:38
 msgid "Save"
-msgstr ""
+msgstr "Vista"
 
 #: editors.py:39
 msgid "Cancel"
-msgstr ""
+msgstr "Hætta við"
 
 #: editors.py:40
 msgid "Close"
-msgstr ""
+msgstr "Loka"
 
 #: editors.py:41
 msgid "Link suggestions"
-msgstr ""
+msgstr "Tillögur að tenglum"
 
 #: editors.py:42
 msgid "More results"
-msgstr ""
+msgstr "Fleiri niðurstöður"
 
 #: editors.py:43
 #, python-brace-format
 msgid "Suggestions: {count}"
-msgstr ""
+msgstr "Tillögur: {count}"
 
 #: editors.py:46
 msgid "Undo"

@@ -31,56 +31,56 @@ msgstr "Vaihda tekstilisäosien rivin sisäinen muokkaustila"
 
 #: contrib/filer_image/__init__.py:87
 msgid "Filer image"
-msgstr ""
+msgstr "Filer-kuva"
 
 #: contrib/filer_image/__init__.py:102
 msgid "Image class"
-msgstr ""
+msgstr "Kuvan luokka"
 
 #: editors.py:33
 msgid "Text editor"
-msgstr ""
+msgstr "Tekstieditori"
 
 #: editors.py:34
 msgid "Formatting"
-msgstr ""
+msgstr "Muotoilu"
 
 #: editors.py:35
 msgid "Block formatting"
-msgstr ""
+msgstr "Lohkon muotoilu"
 
 #: editors.py:36
 msgid "Block actions"
-msgstr ""
+msgstr "Lohkon toiminnot"
 
 #: editors.py:37
 msgid "Editor options"
-msgstr ""
+msgstr "Editorin asetukset"
 
 #: editors.py:38
 msgid "Save"
-msgstr ""
+msgstr "Tallenna"
 
 #: editors.py:39
 msgid "Cancel"
-msgstr ""
+msgstr "Peruuta"
 
 #: editors.py:40
 msgid "Close"
-msgstr ""
+msgstr "Sulje"
 
 #: editors.py:41
 msgid "Link suggestions"
-msgstr ""
+msgstr "Linkkiehdotukset"
 
 #: editors.py:42
 msgid "More results"
-msgstr ""
+msgstr "Lisää tuloksia"
 
 #: editors.py:43
 #, python-brace-format
 msgid "Suggestions: {count}"
-msgstr ""
+msgstr "Ehdotuksia: {count}"
 
 #: editors.py:46
 msgid "Undo"

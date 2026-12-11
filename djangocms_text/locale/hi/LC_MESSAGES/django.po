@@ -31,56 +31,56 @@ msgstr "टेक्स्ट प्लगइन के लिए इनला�
 
 #: contrib/filer_image/__init__.py:87
 msgid "Filer image"
-msgstr ""
+msgstr "Filer छवि"
 
 #: contrib/filer_image/__init__.py:102
 msgid "Image class"
-msgstr ""
+msgstr "छवि का क्लास"
 
 #: editors.py:33
 msgid "Text editor"
-msgstr ""
+msgstr "टेक्स्ट संपादक"
 
 #: editors.py:34
 msgid "Formatting"
-msgstr ""
+msgstr "स्वरूपण"
 
 #: editors.py:35
 msgid "Block formatting"
-msgstr ""
+msgstr "ब्लॉक स्वरूपण"
 
 #: editors.py:36
 msgid "Block actions"
-msgstr ""
+msgstr "ब्लॉक क्रियाएँ"
 
 #: editors.py:37
 msgid "Editor options"
-msgstr ""
+msgstr "संपादक विकल्प"
 
 #: editors.py:38
 msgid "Save"
-msgstr ""
+msgstr "सहेजें"
 
 #: editors.py:39
 msgid "Cancel"
-msgstr ""
+msgstr "रद्द करें"
 
 #: editors.py:40
 msgid "Close"
-msgstr ""
+msgstr "बंद करें"
 
 #: editors.py:41
 msgid "Link suggestions"
-msgstr ""
+msgstr "लिंक सुझाव"
 
 #: editors.py:42
 msgid "More results"
-msgstr ""
+msgstr "अधिक परिणाम"
 
 #: editors.py:43
 #, python-brace-format
 msgid "Suggestions: {count}"
-msgstr ""
+msgstr "सुझाव: {count}"
 
 #: editors.py:46
 msgid "Undo"

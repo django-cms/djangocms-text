@@ -31,56 +31,56 @@ msgstr "Переключить режим встроенного редакти�
 
 #: contrib/filer_image/__init__.py:87
 msgid "Filer image"
-msgstr ""
+msgstr "Изображение Filer"
 
 #: contrib/filer_image/__init__.py:102
 msgid "Image class"
-msgstr ""
+msgstr "Класс изображения"
 
 #: editors.py:33
 msgid "Text editor"
-msgstr ""
+msgstr "Текстовый редактор"
 
 #: editors.py:34
 msgid "Formatting"
-msgstr ""
+msgstr "Форматирование"
 
 #: editors.py:35
 msgid "Block formatting"
-msgstr ""
+msgstr "Форматирование блока"
 
 #: editors.py:36
 msgid "Block actions"
-msgstr ""
+msgstr "Действия с блоком"
 
 #: editors.py:37
 msgid "Editor options"
-msgstr ""
+msgstr "Параметры редактора"
 
 #: editors.py:38
 msgid "Save"
-msgstr ""
+msgstr "Сохранить"
 
 #: editors.py:39
 msgid "Cancel"
-msgstr ""
+msgstr "Отмена"
 
 #: editors.py:40
 msgid "Close"
-msgstr ""
+msgstr "Закрыть"
 
 #: editors.py:41
 msgid "Link suggestions"
-msgstr ""
+msgstr "Предложения ссылок"
 
 #: editors.py:42
 msgid "More results"
-msgstr ""
+msgstr "Больше результатов"
 
 #: editors.py:43
 #, python-brace-format
 msgid "Suggestions: {count}"
-msgstr ""
+msgstr "Предложения: {count}"
 
 #: editors.py:46
 msgid "Undo"

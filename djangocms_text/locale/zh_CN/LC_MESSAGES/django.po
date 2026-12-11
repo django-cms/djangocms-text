@@ -31,56 +31,56 @@ msgstr "切换到锲入式文本插件的编辑模式"
 
 #: contrib/filer_image/__init__.py:87
 msgid "Filer image"
-msgstr ""
+msgstr "Filer 图片"
 
 #: contrib/filer_image/__init__.py:102
 msgid "Image class"
-msgstr ""
+msgstr "图片类"
 
 #: editors.py:33
 msgid "Text editor"
-msgstr ""
+msgstr "文本编辑器"
 
 #: editors.py:34
 msgid "Formatting"
-msgstr ""
+msgstr "格式设置"
 
 #: editors.py:35
 msgid "Block formatting"
-msgstr ""
+msgstr "块格式设置"
 
 #: editors.py:36
 msgid "Block actions"
-msgstr ""
+msgstr "块操作"
 
 #: editors.py:37
 msgid "Editor options"
-msgstr ""
+msgstr "编辑器选项"
 
 #: editors.py:38
 msgid "Save"
-msgstr ""
+msgstr "保存"
 
 #: editors.py:39
 msgid "Cancel"
-msgstr ""
+msgstr "取消"
 
 #: editors.py:40
 msgid "Close"
-msgstr ""
+msgstr "关闭"
 
 #: editors.py:41
 msgid "Link suggestions"
-msgstr ""
+msgstr "链接建议"
 
 #: editors.py:42
 msgid "More results"
-msgstr ""
+msgstr "更多结果"
 
 #: editors.py:43
 #, python-brace-format
 msgid "Suggestions: {count}"
-msgstr ""
+msgstr "建议：{count}"
 
 #: editors.py:46
 msgid "Undo"

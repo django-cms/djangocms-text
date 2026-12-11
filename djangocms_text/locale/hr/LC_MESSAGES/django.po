@@ -31,56 +31,56 @@ msgstr "Uključi/isključi ugrađeni način uređivanja za tekstualne dodatke"
 
 #: contrib/filer_image/__init__.py:87
 msgid "Filer image"
-msgstr ""
+msgstr "Filer slika"
 
 #: contrib/filer_image/__init__.py:102
 msgid "Image class"
-msgstr ""
+msgstr "Klasa slike"
 
 #: editors.py:33
 msgid "Text editor"
-msgstr ""
+msgstr "Uređivač teksta"
 
 #: editors.py:34
 msgid "Formatting"
-msgstr ""
+msgstr "Oblikovanje"
 
 #: editors.py:35
 msgid "Block formatting"
-msgstr ""
+msgstr "Oblikovanje bloka"
 
 #: editors.py:36
 msgid "Block actions"
-msgstr ""
+msgstr "Radnje bloka"
 
 #: editors.py:37
 msgid "Editor options"
-msgstr ""
+msgstr "Mogućnosti uređivača"
 
 #: editors.py:38
 msgid "Save"
-msgstr ""
+msgstr "Spremi"
 
 #: editors.py:39
 msgid "Cancel"
-msgstr ""
+msgstr "Odustani"
 
 #: editors.py:40
 msgid "Close"
-msgstr ""
+msgstr "Zatvori"
 
 #: editors.py:41
 msgid "Link suggestions"
-msgstr ""
+msgstr "Prijedlozi poveznica"
 
 #: editors.py:42
 msgid "More results"
-msgstr ""
+msgstr "Više rezultata"
 
 #: editors.py:43
 #, python-brace-format
 msgid "Suggestions: {count}"
-msgstr ""
+msgstr "Prijedlozi: {count}"
 
 #: editors.py:46
 msgid "Undo"

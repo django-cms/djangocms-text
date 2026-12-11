@@ -2,15 +2,54 @@
 Changelog
 =========
 
-Unreleased
-==========
+1.1.1 (2026-12-11)
+==================
 
+* fix: Keep the inline toolbar visible and return focus to the editor when
+  closing a toolbar dropdown with its toggle button.
+  See https://github.com/django-cms/djangocms-text/pull/227.
+* fix: Align modal toolbar icons, remove the modal editing area's focus ring,
+  and reveal a hidden inline toolbar before focusing it with ``Alt+F10``.
+  See https://github.com/django-cms/djangocms-text/pull/228.
 * fix: Honor CKEditor 4 ``removePlugins``, ``disallowedContent``, and
   ``extraAllowedContent`` in ``TEXT_EDITOR_SETTINGS`` by extending the built-in
   settings while preserving their restrictions. Support string and object
   content rules. Reject rules that strip internal CMS plugin markers or their
   built-in attributes to prevent child plugins from being deleted on save.
   See https://github.com/django-cms/djangocms-text/issues/230.
+* translations: Complete the missing accessibility and Filer image labels in
+  31 locales, bringing all 33 catalogs to full translation coverage.
+* ci: Update pre-commit hooks.
+  See https://github.com/django-cms/djangocms-text/pull/229.
+
+1.1.0 (2026-11-18)
+==================
+
+* feat: Add keyboard navigation to TipTap toolbars, dropdowns, link suggestions,
+  and dialogs, including ``Alt+F10`` to focus the toolbar and Escape to leave
+  inline editing. Improve accessibility labels and focus handling.
+  See https://github.com/django-cms/djangocms-text/pull/221.
+* fix: Add fallback brightness for CKEditor 4 icons in dark mode.
+  See https://github.com/django-cms/djangocms-text/pull/222.
+* fix: Give temporary models in migration 0003 an explicit app label to avoid
+  conflicts with registered models, by @teddygood.
+  See https://github.com/django-cms/djangocms-text/pull/224.
+* fix: Resolve editor, child-plugin, and HTML sanitization settings on each use
+  so changes made with ``override_settings`` take effect without restarting.
+  See https://github.com/django-cms/djangocms-text/pull/225.
+* deprecation: Mark the ``djangocms_text_ckeditor`` compatibility package,
+  ``TEXT_ADDITIONAL_TAGS``, non-dictionary ``TEXT_ADDITIONAL_ATTRIBUTES``, and
+  the ``clean_html(full=...)`` argument for removal in 2.0.
+  See https://github.com/django-cms/djangocms-text/pull/225.
+* chore: Include translation source files and license files in packages, and
+  remove obsolete Aldryn scaffolding and legacy build/test configuration.
+  See https://github.com/django-cms/djangocms-text/pull/225.
+* ci: Update pre-commit hooks.
+  See https://github.com/django-cms/djangocms-text/pull/223.
+
+**New Contributors**
+
+* @teddygood made their first contribution in https://github.com/django-cms/djangocms-text/pull/224.
 
 1.0.2 (2026-10-15)
 ==================

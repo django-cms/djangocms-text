@@ -31,56 +31,56 @@ msgstr "Metin eklentileri için satır içi düzenleme modunu değiştir"
 
 #: contrib/filer_image/__init__.py:87
 msgid "Filer image"
-msgstr ""
+msgstr "Filer görseli"
 
 #: contrib/filer_image/__init__.py:102
 msgid "Image class"
-msgstr ""
+msgstr "Görsel sınıfı"
 
 #: editors.py:33
 msgid "Text editor"
-msgstr ""
+msgstr "Metin düzenleyici"
 
 #: editors.py:34
 msgid "Formatting"
-msgstr ""
+msgstr "Biçimlendirme"
 
 #: editors.py:35
 msgid "Block formatting"
-msgstr ""
+msgstr "Blok biçimlendirme"
 
 #: editors.py:36
 msgid "Block actions"
-msgstr ""
+msgstr "Blok işlemleri"
 
 #: editors.py:37
 msgid "Editor options"
-msgstr ""
+msgstr "Düzenleyici seçenekleri"
 
 #: editors.py:38
 msgid "Save"
-msgstr ""
+msgstr "Kaydet"
 
 #: editors.py:39
 msgid "Cancel"
-msgstr ""
+msgstr "İptal"
 
 #: editors.py:40
 msgid "Close"
-msgstr ""
+msgstr "Kapat"
 
 #: editors.py:41
 msgid "Link suggestions"
-msgstr ""
+msgstr "Bağlantı önerileri"
 
 #: editors.py:42
 msgid "More results"
-msgstr ""
+msgstr "Daha fazla sonuç"
 
 #: editors.py:43
 #, python-brace-format
 msgid "Suggestions: {count}"
-msgstr ""
+msgstr "Öneriler: {count}"
 
 #: editors.py:46
 msgid "Undo"

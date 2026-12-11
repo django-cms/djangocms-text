@@ -31,56 +31,56 @@ msgstr "تغییر حالت ویرایش درون‌خطی برای افزونه
 
 #: contrib/filer_image/__init__.py:87
 msgid "Filer image"
-msgstr ""
+msgstr "تصویر Filer"
 
 #: contrib/filer_image/__init__.py:102
 msgid "Image class"
-msgstr ""
+msgstr "کلاس تصویر"
 
 #: editors.py:33
 msgid "Text editor"
-msgstr ""
+msgstr "ویرایشگر متن"
 
 #: editors.py:34
 msgid "Formatting"
-msgstr ""
+msgstr "قالب‌بندی"
 
 #: editors.py:35
 msgid "Block formatting"
-msgstr ""
+msgstr "قالب‌بندی بلوک"
 
 #: editors.py:36
 msgid "Block actions"
-msgstr ""
+msgstr "عملیات بلوک"
 
 #: editors.py:37
 msgid "Editor options"
-msgstr ""
+msgstr "گزینه‌های ویرایشگر"
 
 #: editors.py:38
 msgid "Save"
-msgstr ""
+msgstr "ذخیره"
 
 #: editors.py:39
 msgid "Cancel"
-msgstr ""
+msgstr "لغو"
 
 #: editors.py:40
 msgid "Close"
-msgstr ""
+msgstr "بستن"
 
 #: editors.py:41
 msgid "Link suggestions"
-msgstr ""
+msgstr "پیشنهادهای پیوند"
 
 #: editors.py:42
 msgid "More results"
-msgstr ""
+msgstr "نتایج بیشتر"
 
 #: editors.py:43
 #, python-brace-format
 msgid "Suggestions: {count}"
-msgstr ""
+msgstr "پیشنهادها: {count}"
 
 #: editors.py:46
 msgid "Undo"

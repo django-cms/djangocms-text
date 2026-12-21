@@ -2,6 +2,17 @@
 Changelog
 =========
 
+Unreleased
+==========
+
+* fix: Discover frontend-editable models on first use instead of in
+  ``AppConfig.ready()``. Discovery builds admin forms, which can query the
+  database (django CMS grouper admins look up the current site), so every
+  management command printed Django's "Accessing the database during app
+  initialization" ``RuntimeWarning``.
+  See https://github.com/django-cms/djangocms-text/pull/205 for the same
+  problem in the Filer image contrib app.
+
 1.1.1 (2026-12-11)
 ==================
 

@@ -24,20 +24,41 @@ def _make_model(app_label: str, model_name: str):
 
 @skipIf(settings.CMS_NOT_USED, "Skipping app tests because djangocms is not installed")
 class AppsConfigTestCase(SimpleTestCase):
-    def test_ready_populates_inline_models_and_registers_checks(self):
+    def test_ready_registers_checks_without_discovering_inline_models(self):
         app_config = TextConfig("djangocms_text", import_module("djangocms_text"))
-        expected_inline_models = {"tests-sample-field": "CharField"}
 
         with (
-            patch("djangocms_text.apps.discover_inline_editable_models", return_value=expected_inline_models),
+            patch("djangocms_text.apps.discover_inline_editable_models") as discover_mock,
             patch("djangocms_text.apps.register") as register_mock,
         ):
             app_config.ready()
 
-        self.assertEqual(app_config.inline_models, expected_inline_models)
+        # Discovery instantiates admin forms, which may query the database: not allowed during start-up.
+        discover_mock.assert_not_called()
         self.assertEqual(register_mock.call_count, 2)
         register_mock.assert_any_call(check_ckeditor_settings)
         register_mock.assert_any_call(check_no_cms_config)
+
+    def test_inline_models_are_discovered_on_first_use_and_cached(self):
+        app_config = TextConfig("djangocms_text", import_module("djangocms_text"))
+        expected_inline_models = {"tests-sample-field": "CharField"}
+
+        with patch(
+            "djangocms_text.apps.discover_inline_editable_models", return_value=expected_inline_models
+        ) as discover_mock:
+            self.assertEqual(app_config.inline_models, expected_inline_models)
+            self.assertEqual(app_config.inline_models, expected_inline_models)
+
+        discover_mock.assert_called_once_with()
+
+    def test_inline_models_can_still_be_assigned(self):
+        app_config = TextConfig("djangocms_text", import_module("djangocms_text"))
+        app_config.inline_models = {"tests-other-field": "CharField"}
+
+        with patch("djangocms_text.apps.discover_inline_editable_models") as discover_mock:
+            self.assertEqual(app_config.inline_models, {"tests-other-field": "CharField"})
+
+        discover_mock.assert_not_called()
 
 
 @skipIf(settings.CMS_NOT_USED, "Skipping app tests because djangocms is not installed")

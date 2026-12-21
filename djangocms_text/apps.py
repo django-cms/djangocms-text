@@ -8,10 +8,26 @@ class TextConfig(AppConfig):
     name = "djangocms_text"
     verbose_name = "django CMS Rich Text"
     default_auto_field = "django.db.models.BigAutoField"
-    inline_models: dict[str, str] = {}
+    _inline_models: dict[str, str] | None = None
+
+    @property
+    def inline_models(self) -> dict[str, str]:
+        """Frontend-editable models and plugin fields, discovered on first use.
+
+        Discovery instantiates admin forms, and the admin of a third party app may query the database
+        while doing so (django CMS grouper admins look up the current ``Site``). Queries are discouraged in
+        ``AppConfig.ready()``, so discovery waits until the toolbar first needs the result, by which time
+        every admin is registered and the database is available.
+        """
+        if self._inline_models is None:
+            self._inline_models = discover_inline_editable_models()
+        return self._inline_models
+
+    @inline_models.setter
+    def inline_models(self, value: dict[str, str]) -> None:
+        self._inline_models = value
 
     def ready(self):
-        self.inline_models = discover_inline_editable_models()
         register(check_ckeditor_settings)
         register(check_no_cms_config)
 
